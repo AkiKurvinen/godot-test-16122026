@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dnas2lulqdiag"]
+
+[ext_resource type="PackedScene" uid="uid://bta2hcyq4to4l" path="res://assets/CarPlayer.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bq02kxfck3ysh" path="res://scripts/scene_manager.gd" id="2_0xm2m"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_at475"]
+albedo_color = Color(0.76246476, 1, 0.5996523, 1)
+
+[node name="Main" type="Node3D" unique_id=872711460]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1562567653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19204342, 0)
+use_collision = true
+size = Vector3(20, 0.2, 20)
+material = SubResource("StandardMaterial3D_at475")
+
+[node name="car" parent="." unique_id=610504409 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0617685, 0.29548702, 3.5642204)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1568462206]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 9.304686, 8.556134)
+
+[node name="Node3D" type="Node3D" parent="." unique_id=2029333870]
+script = ExtResource("2_0xm2m")
