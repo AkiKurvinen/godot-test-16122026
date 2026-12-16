@@ -15,7 +15,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025512695, 0.21696472, 0)
 shape = SubResource("BoxShape3D_yrvcp")
 
 [node name="Camera3D" type="Camera3D" parent="." index="2" unique_id=415038707]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6174139, 1.2741089)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6174139, 1.7147166)
 
 [node name="Node3D" type="Node3D" parent="." index="3" unique_id=1737348407]
 script = ExtResource("3_jo84y")
